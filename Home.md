@@ -9,4 +9,5 @@ To update your fork:
 `git merge upstream/master`
 
 To see conflicts:
+
 `git status`
