@@ -11,3 +11,9 @@ To update your fork:
 To see conflicts:
 
 `git status`
+
+To commit:
+
+`git commit` (on the vim editor :q)
+
+`git push`
